@@ -1,0 +1,34 @@
+// Archivo: Producto.java
+package org.example.entidades;
+
+public class Producto {
+
+    private final String nombre;
+    private final String categoria;
+    private final double precio;
+    private final int stock;
+
+    public Producto(String nombre, String categoria, double precio, int stock) {
+        this.nombre = nombre;
+        this.categoria = categoria;
+        this.precio = precio;
+        this.stock = stock;
+    }
+
+    // Getters
+    public String getNombre() {
+        return nombre;
+    }
+
+    public String getCategoria() {
+        return categoria;
+    }
+
+    public double getPrecio() {
+        return precio;
+    }
+
+    public int getStock() {
+        return stock;
+    }
+}
